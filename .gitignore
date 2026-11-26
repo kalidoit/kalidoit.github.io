@@ -61,3 +61,10 @@ assets/uploads/*
 !assets/uploads/ms398nq1j7rf7.png
 !assets/uploads/ms39rwhzbpt8a.png
 !assets/uploads/ms3ajt6gn0rpi.jpg
+
+# ===== 2026-11-26：内部文档与表格不进公开站 =====
+*.xlsx
+*.xls
+*.docx
+*文案清单*
+*内部*
